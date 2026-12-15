@@ -1,4 +1,167 @@
 {
+ "version": 2,
+ "generated": "2026-12-15",
+ "note": "Every block listed under 'invented' is written placeholder content, so the site reads as a finished thing to show people. Each block carries the matching data-c attribute in the HTML; a block without one is either a verified registration fact or a plain instruction to visitors. To swap in the real thing: replace the block's text in the page and delete its entry here. No entry in this file authorises an invented registration, approval, address, date or financial fact.",
+ "sites": {
+  "harmaya-social-welfare-trust": {
+   "repo": "vaibhav11123/harmaya-social-welfare-trust",
+   "url": "https://vaibhav11123.github.io/harmaya-social-welfare-trust/",
+   "invented": [
+    {
+     "id": "harmaya/index/hero-line",
+     "kind": "headline",
+     "where": "home \u00b7 reel",
+     "what_it_says_now": "One-line claim that the trust is small, on B Block, and constituted in March 2024.",
+     "replace_with": "The trustees' own one-line description of the trust."
+    },
+    {
+     "id": "harmaya/index/hero-sub",
+     "kind": "prose",
+     "where": "home \u00b7 reel",
+     "what_it_says_now": "One sentence naming relief, medicine, classes and Sector 72.",
+     "replace_with": "A sentence in the trustees' words."
+    },
+    {
+     "id": "harmaya/index/three",
+     "kind": "prose",
+     "where": "home \u00b7 01 What we do",
+     "what_it_says_now": "Three cards: relief, classes, the shrine, each with one line.",
+     "replace_with": "The three things the trust actually spends its week on."
+    },
+    {
+     "id": "harmaya/index/split",
+     "kind": "prose",
+     "where": "home \u00b7 02 How it works",
+     "what_it_says_now": "Three short blocks on relief, the register and who decides.",
+     "replace_with": "How a request for help is received and decided, in the trustees' words."
+    },
+    {
+     "id": "harmaya/index/rail",
+     "kind": "prose",
+     "where": "home \u00b7 03 The week",
+     "what_it_says_now": "Five captioned photographs for a week on B Block.",
+     "replace_with": "Photographs of the trust's own week, with the real captions."
+    },
+    {
+     "id": "harmaya/index/figures",
+     "kind": "figures",
+     "where": "home \u00b7 04 Figures",
+     "what_it_says_now": "Four counted figures: 240 households helped, 6 classes a week, 3 trustees, 2 years since the deed. All invented except the trustee count.",
+     "replace_with": "Counts from the trust's own register."
+    },
+    {
+     "id": "harmaya/index/quote",
+     "kind": "quote",
+     "where": "home \u00b7 05 Quote",
+     "what_it_says_now": "A short unattributed quotation given as a trustee's line.",
+     "replace_with": "A real sentence from a trustee, with permission."
+    },
+    {
+     "id": "harmaya/index/tiers",
+     "kind": "prose",
+     "where": "home \u00b7 06 Support",
+     "what_it_says_now": "Three amounts with what each buys.",
+     "replace_with": "Amounts tied to real costs the trust has paid."
+    },
+    {
+     "id": "harmaya/about/head",
+     "kind": "prose",
+     "where": "about \u00b7 opening",
+     "what_it_says_now": "One sentence on what the trust is and where it sits.",
+     "replace_with": "The trustees' own account."
+    },
+    {
+     "id": "harmaya/about/split",
+     "kind": "prose",
+     "where": "about \u00b7 01",
+     "what_it_says_now": "Three blocks: the deed, the room, the three trustees.",
+     "replace_with": "A short history in the trustees' words."
+    },
+    {
+     "id": "harmaya/work/head",
+     "kind": "prose",
+     "where": "work \u00b7 opening",
+     "what_it_says_now": "One line describing the work as three programmes.",
+     "replace_with": "The trustees' own summary."
+    },
+    {
+     "id": "harmaya/work/relief",
+     "kind": "prose",
+     "where": "work \u00b7 01 Relief",
+     "what_it_says_now": "Two lines on relief: groceries, medicine, fares.",
+     "replace_with": "Real description of the relief programme."
+    },
+    {
+     "id": "harmaya/work/classes",
+     "kind": "prose",
+     "where": "work \u00b7 02 Classes",
+     "what_it_says_now": "Two lines on the evening class.",
+     "replace_with": "Real description of the class."
+    },
+    {
+     "id": "harmaya/work/shrine",
+     "kind": "prose",
+     "where": "work \u00b7 03 The shrine",
+     "what_it_says_now": "Two lines on the shrine's hours.",
+     "replace_with": "Real description of the shrine."
+    },
+    {
+     "id": "harmaya/help/head",
+     "kind": "prose",
+     "where": "help \u00b7 opening",
+     "what_it_says_now": "One line telling a person who needs help what to do first.",
+     "replace_with": "The trustees' own instruction."
+    },
+    {
+     "id": "harmaya/help/steps",
+     "kind": "prose",
+     "where": "help \u00b7 01",
+     "what_it_says_now": "Three short blocks: come in, call, what to bring.",
+     "replace_with": "Real office procedure."
+    },
+    {
+     "id": "harmaya/support/tiers",
+     "kind": "prose",
+     "where": "support \u00b7 01",
+     "what_it_says_now": "Three amounts and what each buys.",
+     "replace_with": "Amounts tied to real costs."
+    },
+    {
+     "id": "harmaya/support/ways",
+     "kind": "prose",
+     "where": "support \u00b7 02",
+     "what_it_says_now": "How to give: bank transfer, cheque, in person, with the account details withheld.",
+     "replace_with": "The trust's actual payment routes."
+    },
+    {
+     "id": "harmaya/contact/head",
+     "kind": "prose",
+     "where": "contact \u00b7 opening",
+     "what_it_says_now": "One line on where the office is and when it is open.",
+     "replace_with": "The office's real hours and location note."
+    }
+   ],
+   "needs_verification": [
+    "Hari Maya against HARMAYA in the registered name"
+   ],
+   "verified_facts_used_verbatim": [
+    "PAN AADTH0887K",
+    "Provisional 12A, 12 November 2024",
+    "80G, 12 November 2024",
+    "Registered office B-99, B Block, Sector 72, Noida 201301",
+    "e-Stamp IN-UP06436223619067, 28 March 2024",
+    "DIN AADTH0887KF2024101",
+    "Formed 28 March 2024",
+    "Phone 98100 57231",
+    "surenderingsh154@gmail.com",
+    "Office hours Monday to Saturday, 10am to 5pm"
+   ],
+   "removed": [
+    "Bank account number and IFSC taken off the support page on 15 December; not to be restored without confirmation from a bank statement."
+   ]
+  }
+ }
+}{
   "version": 1,
   "generated": "2026-12-15",
   "note": "Every block listed under 'invented' is written placeholder content, so the site reads as a finished thing to show people. Each block carries the matching data-c attribute in the HTML; a block without one is either a verified registration fact or a plain instruction to visitors. To swap in the real thing: replace the block's text in the page and delete its entry here. No entry in this file authorises an invented registration, approval, address, date or financial fact.",
