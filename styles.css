@@ -129,7 +129,7 @@ ul{list-style:none}
 .rail__progress i{display:block;height:1px;width:0;background:#F5F1E8}
 .rail.is-pinned .rail__pin{height:100svh}
 @media(max-width:759px){
-  .rail__pin{height:auto;display:block;padding:clamp(3rem,8vw,4rem) 0 clamp(2rem,6vw,3rem)}
+  .rail__pin{height:auto;display:block;padding:clamp(2.6rem,7vw,3.4rem) 0 .9rem}
   .rail__track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}
   .rail__card{flex:0 0 78vw;scroll-snap-align:start}
   .rail__head{position:static;margin:0 var(--gutter) var(--s4)}
