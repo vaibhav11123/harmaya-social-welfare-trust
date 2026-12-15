@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "generated": "2026-12-15",
  "note": "Every block listed under 'invented' is written placeholder content, so the site reads as a finished thing to show people. Each block carries the matching data-c attribute in the HTML; a block without one is either a verified registration fact or a plain instruction to visitors. To swap in the real thing: replace the block's text in the page and delete its entry here. No entry in this file authorises an invented registration, approval, address, date or financial fact.",
  "sites": {
@@ -8,156 +8,201 @@
    "url": "https://vaibhav11123.github.io/harmaya-social-welfare-trust/",
    "invented": [
     {
-     "id": "harmaya/index/hero-line",
-     "kind": "headline",
-     "where": "home \u00b7 reel",
-     "what_it_says_now": "One-line claim that the trust is small, on B Block, and constituted in March 2024.",
-     "replace_with": "The trustees' own one-line description of the trust."
+     "id": "harmaya/index/scatter-1",
+     "kind": "caption",
+     "where": "home &middot; opening, portrait 1",
+     "what_it_says_now": "A short label naming who the stand-in photograph shows: \"Household, B Block\".",
+     "replace_with": "The name or plain description of the person or group actually photographed."
     },
     {
-     "id": "harmaya/index/hero-sub",
-     "kind": "prose",
-     "where": "home \u00b7 reel",
-     "what_it_says_now": "One sentence naming relief, medicine, classes and Sector 72.",
-     "replace_with": "A sentence in the trustees' words."
+     "id": "harmaya/index/scatter-2",
+     "kind": "caption",
+     "where": "home &middot; opening, portrait 2",
+     "what_it_says_now": "A short label naming who the stand-in photograph shows: \"A neighbour, Sector 72\".",
+     "replace_with": "The name or plain description of the person or group actually photographed."
     },
     {
-     "id": "harmaya/index/three",
-     "kind": "prose",
-     "where": "home \u00b7 01 What we do",
-     "what_it_says_now": "Three cards: relief, classes, the shrine, each with one line.",
-     "replace_with": "The three things the trust actually spends its week on."
+     "id": "harmaya/index/scatter-3",
+     "kind": "caption",
+     "where": "home &middot; opening, portrait 3",
+     "what_it_says_now": "A short label naming who the stand-in photograph shows: \"Evening class\".",
+     "replace_with": "The name or plain description of the person or group actually photographed."
     },
     {
-     "id": "harmaya/index/split",
-     "kind": "prose",
-     "where": "home \u00b7 02 How it works",
-     "what_it_says_now": "Three short blocks on relief, the register and who decides.",
-     "replace_with": "How a request for help is received and decided, in the trustees' words."
+     "id": "harmaya/index/scatter-4",
+     "kind": "caption",
+     "where": "home &middot; opening, portrait 4",
+     "what_it_says_now": "A short label naming who the stand-in photograph shows: \"The class, six o'clock\".",
+     "replace_with": "The name or plain description of the person or group actually photographed."
     },
     {
-     "id": "harmaya/index/rail",
-     "kind": "prose",
-     "where": "home \u00b7 03 The week",
-     "what_it_says_now": "Five captioned photographs for a week on B Block.",
-     "replace_with": "Photographs of the trust's own week, with the real captions."
+     "id": "harmaya/index/scatter-5",
+     "kind": "caption",
+     "where": "home &middot; opening, portrait 5",
+     "what_it_says_now": "A short label naming who the stand-in photograph shows: \"The kitchen\".",
+     "replace_with": "The name or plain description of the person or group actually photographed."
     },
     {
-     "id": "harmaya/index/figures",
-     "kind": "figures",
-     "where": "home \u00b7 04 Figures",
-     "what_it_says_now": "Four counted figures: 240 households helped, 6 classes a week, 3 trustees, 2 years since the deed. All invented except the trustee count.",
-     "replace_with": "Counts from the trust's own register."
+     "id": "harmaya/index/scatter-6",
+     "kind": "caption",
+     "where": "home &middot; opening, portrait 6",
+     "what_it_says_now": "A short label naming who the stand-in photograph shows: \"The lane behind the market\".",
+     "replace_with": "The name or plain description of the person or group actually photographed."
+    },
+    {
+     "id": "harmaya/index/map-1",
+     "kind": "caption",
+     "where": "home &middot; 02 B Block map, stop 1",
+     "what_it_says_now": "The map label and caption for one place: \"B-99, the office &mdash; Relief, and the register\".",
+     "replace_with": "The place as the trustees name it, and one true line about it."
+    },
+    {
+     "id": "harmaya/index/map-2",
+     "kind": "caption",
+     "where": "home &middot; 02 B Block map, stop 2",
+     "what_it_says_now": "The map label and caption for one place: \"The shrine &mdash; Open six to eight, every day\".",
+     "replace_with": "The place as the trustees name it, and one true line about it."
+    },
+    {
+     "id": "harmaya/index/map-3",
+     "kind": "caption",
+     "where": "home &middot; 02 B Block map, stop 3",
+     "what_it_says_now": "The map label and caption for one place: \"The evening class &mdash; Six days a week, after school\".",
+     "replace_with": "The place as the trustees name it, and one true line about it."
+    },
+    {
+     "id": "harmaya/index/map-4",
+     "kind": "caption",
+     "where": "home &middot; 02 B Block map, stop 4",
+     "what_it_says_now": "The map label and caption for one place: \"The market &mdash; The Tuesday run, before six\".",
+     "replace_with": "The place as the trustees name it, and one true line about it."
+    },
+    {
+     "id": "harmaya/index/band-1",
+     "kind": "caption",
+     "where": "home &middot; 03 The work, band 01",
+     "what_it_says_now": "A caption under a stand-in photograph: \"A month of dry ration, a prescription filled, or the fare to a hospital in Delhi. Decided in the week it is asked for.\"",
+     "replace_with": "The trustees&rsquo; own account of what the photograph shows."
+    },
+    {
+     "id": "harmaya/index/band-2",
+     "kind": "caption",
+     "where": "home &middot; 03 The work, band 02",
+     "what_it_says_now": "A caption under a stand-in photograph: \"Children from the lane behind the market, after school. Reading first, then arithmetic. A register is kept of who came.\"",
+     "replace_with": "The trustees&rsquo; own account of what the photograph shows."
+    },
+    {
+     "id": "harmaya/index/band-3",
+     "kind": "caption",
+     "where": "home &middot; 03 The work, band 03",
+     "what_it_says_now": "A caption under a stand-in photograph: \"Before six, the trustees walk the market with the week&rsquo;s list. What is bought is written down the same morning.\"",
+     "replace_with": "The trustees&rsquo; own account of what the photograph shows."
+    },
+    {
+     "id": "harmaya/index/fig-1",
+     "kind": "figure",
+     "where": "home &middot; 05 In numbers",
+     "what_it_says_now": "A counted figure: 240 &mdash; Households helped.",
+     "replace_with": "The number from the register, for the year it covers."
+    },
+    {
+     "id": "harmaya/index/fig-2",
+     "kind": "figure",
+     "where": "home &middot; 05 In numbers",
+     "what_it_says_now": "A counted figure: 6 &mdash; Classes a week.",
+     "replace_with": "The number from the register, for the year it covers."
+    },
+    {
+     "id": "harmaya/index/fig-3",
+     "kind": "figure",
+     "where": "home &middot; 05 In numbers",
+     "what_it_says_now": "A counted figure: 3 &mdash; Trustees, none paid.",
+     "replace_with": "The number from the register, for the year it covers."
+    },
+    {
+     "id": "harmaya/index/fig-4",
+     "kind": "figure",
+     "where": "home &middot; 05 In numbers",
+     "what_it_says_now": "A counted figure: 2 &mdash; Years since the deed.",
+     "replace_with": "The number from the register, for the year it covers."
     },
     {
      "id": "harmaya/index/quote",
      "kind": "quote",
-     "where": "home \u00b7 05 Quote",
-     "what_it_says_now": "A short unattributed quotation given as a trustee's line.",
-     "replace_with": "A real sentence from a trustee, with permission."
+     "where": "home &middot; pull quote",
+     "what_it_says_now": "A sentence attributed to \"a trustee\".",
+     "replace_with": "The trustee&rsquo;s own words, with their name, or the quote removed."
     },
     {
-     "id": "harmaya/index/tiers",
+     "id": "harmaya/index/tier-1",
      "kind": "prose",
-     "where": "home \u00b7 06 Support",
-     "what_it_says_now": "Three amounts with what each buys.",
-     "replace_with": "Amounts tied to real costs the trust has paid."
+     "where": "home &middot; 06 Support",
+     "what_it_says_now": "What one amount buys: Rs 500 &mdash; A week of groceries for one household.",
+     "replace_with": "The trustees&rsquo; own figure for what a gift buys."
     },
     {
-     "id": "harmaya/about/head",
+     "id": "harmaya/index/tier-2",
      "kind": "prose",
-     "where": "about \u00b7 opening",
-     "what_it_says_now": "One sentence on what the trust is and where it sits.",
-     "replace_with": "The trustees' own account."
+     "where": "home &middot; 06 Support",
+     "what_it_says_now": "What one amount buys: Rs 1,500 &mdash; Books and a uniform for one child, for a year.",
+     "replace_with": "The trustees&rsquo; own figure for what a gift buys."
     },
     {
-     "id": "harmaya/about/split",
+     "id": "harmaya/index/tier-3",
      "kind": "prose",
-     "where": "about \u00b7 01",
-     "what_it_says_now": "Three blocks: the deed, the room, the three trustees.",
-     "replace_with": "A short history in the trustees' words."
+     "where": "home &middot; 06 Support",
+     "what_it_says_now": "What one amount buys: Rs 5,000 &mdash; A month of medicines for a household with an elder.",
+     "replace_with": "The trustees&rsquo; own figure for what a gift buys."
     },
     {
-     "id": "harmaya/work/head",
+     "id": "harmaya/support/tier-1",
      "kind": "prose",
-     "where": "work \u00b7 opening",
-     "what_it_says_now": "One line describing the work as three programmes.",
-     "replace_with": "The trustees' own summary."
+     "where": "support &middot; amounts",
+     "what_it_says_now": "What one amount buys: Rs 500 &mdash; A week of groceries for one household.",
+     "replace_with": "The trustees&rsquo; own figure for what a gift buys."
     },
     {
-     "id": "harmaya/work/relief",
+     "id": "harmaya/support/tier-2",
      "kind": "prose",
-     "where": "work \u00b7 01 Relief",
-     "what_it_says_now": "Two lines on relief: groceries, medicine, fares.",
-     "replace_with": "Real description of the relief programme."
+     "where": "support &middot; amounts",
+     "what_it_says_now": "What one amount buys: Rs 1,500 &mdash; Books and a uniform for one child, for a year.",
+     "replace_with": "The trustees&rsquo; own figure for what a gift buys."
     },
     {
-     "id": "harmaya/work/classes",
+     "id": "harmaya/support/tier-3",
      "kind": "prose",
-     "where": "work \u00b7 02 Classes",
-     "what_it_says_now": "Two lines on the evening class.",
-     "replace_with": "Real description of the class."
+     "where": "support &middot; amounts",
+     "what_it_says_now": "What one amount buys: Rs 5,000 &mdash; A month of medicines for a household with an elder.",
+     "replace_with": "The trustees&rsquo; own figure for what a gift buys."
     },
     {
-     "id": "harmaya/work/shrine",
-     "kind": "prose",
-     "where": "work \u00b7 03 The shrine",
-     "what_it_says_now": "Two lines on the shrine's hours.",
-     "replace_with": "Real description of the shrine."
+     "id": "harmaya/work/fig-1",
+     "kind": "figure",
+     "where": "work &middot; In numbers",
+     "what_it_says_now": "A counted figure: 240 &mdash; Households helped.",
+     "replace_with": "The number from the register, for the year it covers."
     },
     {
-     "id": "harmaya/help/head",
-     "kind": "prose",
-     "where": "help \u00b7 opening",
-     "what_it_says_now": "One line telling a person who needs help what to do first.",
-     "replace_with": "The trustees' own instruction."
+     "id": "harmaya/work/fig-2",
+     "kind": "figure",
+     "where": "work &middot; In numbers",
+     "what_it_says_now": "A counted figure: 6 &mdash; Classes a week.",
+     "replace_with": "The number from the register, for the year it covers."
     },
     {
-     "id": "harmaya/help/steps",
-     "kind": "prose",
-     "where": "help \u00b7 01",
-     "what_it_says_now": "Three short blocks: come in, call, what to bring.",
-     "replace_with": "Real office procedure."
+     "id": "harmaya/work/fig-3",
+     "kind": "figure",
+     "where": "work &middot; In numbers",
+     "what_it_says_now": "A counted figure: 3 &mdash; Trustees, none paid.",
+     "replace_with": "The number from the register, for the year it covers."
     },
     {
-     "id": "harmaya/support/tiers",
-     "kind": "prose",
-     "where": "support \u00b7 01",
-     "what_it_says_now": "Three amounts and what each buys.",
-     "replace_with": "Amounts tied to real costs."
-    },
-    {
-     "id": "harmaya/support/ways",
-     "kind": "prose",
-     "where": "support \u00b7 02",
-     "what_it_says_now": "How to give: bank transfer, cheque, in person, with the account details withheld.",
-     "replace_with": "The trust's actual payment routes."
-    },
-    {
-     "id": "harmaya/contact/head",
-     "kind": "prose",
-     "where": "contact \u00b7 opening",
-     "what_it_says_now": "One line on where the office is and when it is open.",
-     "replace_with": "The office's real hours and location note."
+     "id": "harmaya/work/fig-4",
+     "kind": "figure",
+     "where": "work &middot; In numbers",
+     "what_it_says_now": "A counted figure: 2 &mdash; Years since the deed.",
+     "replace_with": "The number from the register, for the year it covers."
     }
-   ],
-   "needs_verification": [
-    "Hari Maya against HARMAYA in the registered name"
-   ],
-   "verified_facts_used_verbatim": [
-    "PAN AADTH0887K",
-    "Provisional 12A, 12 November 2024",
-    "80G, 12 November 2024",
-    "Registered office B-99, B Block, Sector 72, Noida 201301",
-    "e-Stamp IN-UP06436223619067, 28 March 2024",
-    "DIN AADTH0887KF2024101",
-    "Formed 28 March 2024",
-    "Phone 98100 57231",
-    "surenderingsh154@gmail.com",
-    "Office hours Monday to Saturday, 10am to 5pm"
-   ],
-   "removed": [
-    "Bank account number and IFSC taken off the support page on 15 December; not to be restored without confirmation from a bank statement."
    ]
   }
  }
