@@ -83,3 +83,6 @@ html.no-js .w{opacity:1;transform:none}
 .marq--b{transform:translateY(34%)}
 .marq--b .marq__t{font-size:clamp(2.2rem,9.4vw,9rem);-webkit-text-stroke:1px rgba(242,237,227,.6)}
 .nav>a:first-child{font:800 1.05rem/1 Inter,sans-serif;letter-spacing:-.02em;text-transform:none}
+.fig__n{line-height:1;padding-bottom:.55rem}
+.fig__l{margin-top:0;position:relative;z-index:1}
+.figs>div{padding-bottom:.4rem}
