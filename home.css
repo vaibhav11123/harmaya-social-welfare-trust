@@ -86,3 +86,28 @@ html.no-js .w{opacity:1;transform:none}
 .fig__n{line-height:1;padding-bottom:.55rem}
 .fig__l{margin-top:0;position:relative;z-index:1}
 .figs>div{padding-bottom:.4rem}
+/* perf + overlap pass */
+.nav{mix-blend-mode:normal;background:rgba(12,11,8,.78);color:var(--bone)}
+.cur{mix-blend-mode:normal;border-color:rgba(242,237,227,.9);background:rgba(12,11,8,.18)}
+.cur.on{background:var(--bone);border-color:var(--bone)}
+.cur.on span{color:var(--ink)}
+.hero__bg img{filter:none;opacity:.5}
+.hero__scrim{background:linear-gradient(180deg,rgba(12,11,8,.55),rgba(12,11,8,.82) 55%,rgba(12,11,8,.95))}
+.toggle{backdrop-filter:none;background:rgba(12,11,8,.9)}
+.pin__stick{padding-top:clamp(3rem,9vh,5rem);padding-bottom:clamp(2.6rem,7vh,4rem)}
+.pin__track{padding-bottom:.4rem}
+.pin__bar{bottom:clamp(.7rem,3vh,1.2rem)}
+.panel figure{height:min(52vh,470px)}
+.panel h2{font-size:clamp(1.7rem,4.2vw,3.2rem)}
+.marq--a{transform:translateY(-62%)}
+.marq--b{transform:translateY(30%)}
+.fig__n{font-size:clamp(2.2rem,7vw,5.2rem)}
+.figs{gap:0 clamp(.5rem,2vw,2rem)}
+@media(max-width:760px){.fig__l{font-size:.54rem;letter-spacing:.14em}}
+.marq__t{will-change:transform}
+.panel img{will-change:transform}
+.marq--a{transform:translateY(-80%)}
+.marq--b{transform:translateY(24%)}
+.marq--b .marq__t{font-size:clamp(1.9rem,8.2vw,7.6rem)}
+.fig__l{margin-top:.75rem}
+.marq--a{transform:translateY(-90%)}
