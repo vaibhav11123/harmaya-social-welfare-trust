@@ -111,3 +111,38 @@ html.no-js .w{opacity:1;transform:none}
 .marq--b .marq__t{font-size:clamp(1.9rem,8.2vw,7.6rem)}
 .fig__l{margin-top:.75rem}
 .marq--a{transform:translateY(-90%)}
+/* 390 hero: readable wordmark, marquee kept as a strip */
+.hero__m{display:none}
+@media(max-width:700px){
+  .marq--a,.marq--b{display:none}
+  .hero{grid-template-rows:1fr auto}
+  .hero__m{display:block;position:relative;z-index:3;padding:0 var(--gut);align-self:center}
+  .hero__m h1{font-weight:900;font-size:clamp(2.9rem,15.5vw,4.6rem);line-height:.86;letter-spacing:-.05em;text-transform:uppercase}
+  .hero__m p{margin-top:.9rem;font:600 .6rem/1.8 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(242,237,227,.62)}
+  .marq-strip{display:block;position:relative;z-index:3;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(242,237,227,.2);border-bottom:1px solid rgba(242,237,227,.2);margin-top:1.6rem}
+  .marq-strip span{display:inline-block;font-weight:800;font-size:.92rem;letter-spacing:.02em;text-transform:uppercase;padding:.5rem 0;animation:drift 22s linear infinite}
+  .band{min-height:64svh;padding:clamp(2.2rem,7vh,3.4rem) var(--gut)}
+  .band__t{font-size:clamp(2rem,8.6vw,3.4rem)}
+  .pin__stick{padding-top:clamp(2.2rem,7vh,3.4rem)}
+  .panel figure{height:min(42vh,340px)}
+}
+@media(max-width:700px){
+  .nav{flex-wrap:wrap;row-gap:.4rem;padding-bottom:.45rem}
+  .nav>a:first-child{white-space:nowrap}
+  .nav__l{order:3;width:100%;overflow-x:auto;gap:1rem;font-size:.56rem;padding-top:.4rem;border-top:1px solid rgba(242,237,227,.14);scrollbar-width:none}
+  .nav__l::-webkit-scrollbar{display:none}
+  .nav__l a{white-space:nowrap}
+  .hero__m h1{font-size:clamp(2.5rem,13.6vw,4.2rem)}
+  .hero__say{width:100%;max-width:none}
+  .hero__say p{max-width:34ch}
+  .hero__foot{}
+}
+@media(max-width:700px){
+  .pin{height:auto!important}
+  .pin__stick{position:relative;height:auto;padding-bottom:3.2rem}
+  .pin__track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:.8rem;transform:none!important}
+  .pin__track::-webkit-scrollbar{display:none}
+  .panel{flex:0 0 84vw;scroll-snap-align:start}
+  .pin__bar{display:none}
+  .band__t{line-height:1.02;font-size:clamp(1.7rem,7.4vw,2.9rem)}
+}
