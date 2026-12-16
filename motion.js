@@ -40,8 +40,10 @@
   var marqs=[].slice.call(document.querySelectorAll('.marq__t'));
   var pins=[], scales=[], figs=[];
   function measure(){
+    var mobile=innerWidth<=700;
     pins=[].slice.call(document.querySelectorAll('[data-pin]')).map(function(sec){
       var track=sec.querySelector('.pin__track'), bar=sec.querySelector('.pin__bar i');
+      if(mobile){sec.style.height='';return {top:sec.offsetTop,h:sec.offsetHeight,dist:0,track:track,bar:bar};}
       var dist=Math.max(0,track.scrollWidth-innerWidth);
       sec.style.height=(100+(dist/innerHeight)*100)+'vh';
       return {top:sec.offsetTop,h:sec.offsetHeight,dist:dist,track:track,bar:bar};
@@ -57,7 +59,7 @@
     var vh=innerHeight, y=scrollY, off=html.classList.contains('reduced')?0:1;
     for(var i=0;i<marqs.length;i++){marqs[i].style.transform='translate3d('+(-y*(i?0.18:0.34)*off)+'px,0,0)';}
     for(var j=0;j<pins.length;j++){var p=pins[j], pr=Math.min(1,Math.max(0,(y-p.top)/Math.max(1,p.h-vh)));
-      p.track.style.transform='translate3d('+(-pr*p.dist*off)+'px,0,0)'; if(p.bar)p.bar.style.width=(pr*100)+'%';}
+      if(p.dist>0)p.track.style.transform='translate3d('+(-pr*p.dist*off)+'px,0,0)'; if(p.bar)p.bar.style.width=(pr*100)+'%';}
     for(var k=0;k<scales.length;k++){var s=scales[k], r=1-Math.min(1,Math.max(0,(s.top-y+s.h*.5-vh)/vh));
       s.el.style.transform='scale('+(1+r*0.12*off)+')';}
     for(var m=0;m<figs.length;m++){var f=figs[m], pr2=1-Math.min(1,Math.max(0,(vh-(f.top-y))/(vh*0.9)));
