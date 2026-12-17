@@ -229,3 +229,10 @@ html.no-js .w{opacity:1;transform:none}
  .sec__hd span{text-align:left;max-width:none}
  .cards{grid-template-columns:1fr}
 }
+
+@media(max-width:700px){
+  .pin__track{display:block;overflow:visible;padding:0 var(--gut)}
+  .panel{width:100%;flex:none;margin:0 0 clamp(1.6rem,5vh,2.4rem)}
+  .panel:last-child{margin-bottom:0}
+  .pin__hd span:last-child{display:none}
+}
